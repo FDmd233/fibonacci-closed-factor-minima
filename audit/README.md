@@ -9,8 +9,8 @@ g++ -std=c++17 -O2 -Wall -Wextra -pedantic audit/verify_suffix_profiles.cpp -o /
 
 The audit independently reconstructs the three singular-word factor families $W^{21}$, $W^{22}$, and $W^{23}$ from the defining Fibonacci recursion. It computes
 ```math
-\rho(w)=|\operatorname{LRS}(w)|-
-|\operatorname{LRS}(\operatorname{LRS}(w))|
+\rho(w)=|\mathrm{LRS}(w)|-
+|\mathrm{LRS}(\mathrm{LRS}(w))|
 ```
 
 without using the manuscript's piecewise formula: it calculates longest repeated suffixes via the Z-algorithm on reversed words. It then checks all three formulas and exact absence of duplicate family factors for every $k=5,\ldots,14$ and $0\le a\le F_{k-1}-1$, a total of **1,275,912 individual profiles** with factor lengths from 13 to 1596 inclusive.
